@@ -1,8 +1,7 @@
 # Kenya_Revenue_Expenditure-an-Excel-Analysis
 
 ## 📑 Project Overview
-This project is a comprehensive data analysis of a Kenyan county government's revenue and expenditure from 2000 to 2024. The goal was to transform raw public financial data into clear, actionable insights regarding fiscal trends, revenue sources, and spending priorities, answering key questions about the county's financial health.
-
+This project is a comprehensive data analysis of Kenya's government's revenue and expenditure from 2000 to 2024. The goal was to transform raw public financial data into clear, actionable insights regarding fiscal trends, revenue sources, and spending priorities.
 🔗 **Data Source:** Central Bank of Kenya - Government Finance Statistics
 
 ---
@@ -26,15 +25,14 @@ This project is a comprehensive data analysis of a Kenyan county government's re
 ## 📂 Repository Structure
 ```text
 ├── Data/
-│   └── Raw/                           # Original data (CSV format)
-│   └── Processed/                     # Cleaned and merged data workbook
+│   └── Raw/1142265704_Revenue and Expenditure.csv                     # Original data (CSV format)
+│   └── Processed/Cleaned_Revenue_expenditure.xlsx                     # Cleaned and merged data workbook
 ├── Analysis/
-│   └── Kenya_County_Financial_Analysis.xlsx  # Main Excel workbook with dashboards
-├── Reports/
-│   └── Financial_Analysis_Report.docx         # Final written report
-├── Visualizations/                    # (Optional) Exported charts as images
-└── README.md                          # This file
-
+│   └── Analyzed_Revenue&Expenditure.xlsx                              # Main Excel workbook with dashboards
+├── Report
+│   └── Revenue & Expenditure Analysis of Kenya.pdf                    # Final written report
+└── README.md                                                          # This file
+```
 
 
 ## 🧹 Data Cleaning & Transformation
@@ -81,3 +79,8 @@ The main analysis file (`Kenya_County_Financial_Analysis.xlsx`) contains several
 *   Null values in financial data were treated as `0`.
 *   The "Month" column in the raw data was determined to represent yearly aggregates for each fiscal year.
 *   Data from pre-2001 and 2025 was excluded for a consistent 24-year analysis period (2000-2024).
+
+## 👨‍💻 Author
+
+Daniel Musembi Tabu
+🔗 Linkdin: www.linkedin.com/in/daniel-tabu-92516b235
